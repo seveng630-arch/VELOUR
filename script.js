@@ -3,7 +3,7 @@
  * Edit CONFIG below for WhatsApp, Facebook, Web3Forms, and project URLs.
  */
 const CONFIG = {
-  whatsappNumber: '6289696721993',
+  whatsappNumber: '6289606721993',
   whatsappDefaultMsg: {
     en: "Hi Delano, I saw Velour Studio's portfolio and I'd love to claim a free 48-hour homepage concept preview for my business. Here is my venue name / Instagram: ",
     id: 'Halo Delano, saya sudah melihat portofolio Velour Studio dan tertarik klaim pratinjau konsep halaman depan gratis (48 jam) untuk bisnis saya. Nama bisnis / Instagram saya: ',
