@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>VELOUR STUDIO — Interactive Websites for Cafes, Restaurants & Interior Studios</title>
+  <meta name="description" content="Velour Studio crafts fast, atmospheric flagship websites for cafes, restaurants, and interior design studios. Claim your free 48-hour homepage concept preview.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VELOUR STUDIO — Interactive Websites for Cafes, Restaurants & Interior Studios">
+  <meta property="og:description" content="Stop losing great guests because your business only has an Instagram link. Free 48-hour homepage concept previews for hospitality & interior brands.">
+  <meta property="og:image" content="./assets/og/og-preview.jpg">
+  <meta property="og:url" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VELOUR STUDIO — Interactive Websites for Cafes, Restaurants & Interior Studios">
+  <meta name="twitter:description" content="Stop losing great guests because your business only has an Instagram link.">
+  <meta name="twitter:image" content="./assets/og/og-preview.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Desktop Nav -->
+  <nav class="nav-desktop glass-nav" aria-label="Primary">
+    <a href="#hero" class="logo">VELOUR<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#concepts" data-i18n="nav.concepts">Concepts</a></li>
+      <li><a href="#comparison" data-i18n="nav.compare">Compare</a></li>
+      <li><a href="#benefits" data-i18n="nav.benefits">Benefits</a></li>
+      <li><a href="#studio" data-i18n="nav.studio">Studio</a></li>
+      <li><a href="#process" data-i18n="nav.process">Process</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">ENG</button>
+        <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+      </div>
+      <a href="#contact" class="btn btn-gold btn-sm" data-i18n="nav.freePreview">Free Preview</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Top Bar -->
+  <header class="nav-mobile-top">
+    <a href="#hero" class="logo">VELOUR<span class="logo-dot">.</span></a>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">ENG</button>
+      <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+    </div>
+  </header>
+
+  <!-- Mobile Bottom Dock -->
+  <nav class="nav-mobile-dock glass-nav" aria-label="Mobile navigation">
+    <a href="#hero" class="dock-item" data-i18n-aria="dock.home">
+      <i data-lucide="home"></i>
+      <span data-i18n="dock.home">Home</span>
+    </a>
+    <a href="#concepts" class="dock-item" data-i18n-aria="dock.concepts">
+      <i data-lucide="layout-grid"></i>
+      <span data-i18n="dock.concepts">Concepts</span>
+    </a>
+    <a href="#contact" class="dock-item dock-cta" data-i18n-aria="dock.preview">
+      <span class="dock-cta-circle"><i data-lucide="sparkles"></i></span>
+      <span data-i18n="dock.preview">Preview</span>
+    </a>
+    <a href="#comparison" class="dock-item" data-i18n-aria="dock.compare">
+      <i data-lucide="columns-2"></i>
+      <span data-i18n="dock.compare">Compare</span>
+    </a>
+    <a href="#contact" class="dock-item" data-i18n-aria="dock.contact">
+      <i data-lucide="message-circle"></i>
+      <span data-i18n="dock.contact">Contact</span>
+    </a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="section hero">
+      <div class="container hero-inner">
+        <div class="hero-content reveal-up">
+          <p class="status-badge"><span class="status-dot"></span><span data-i18n="hero.badge">Accepting 3 New Hospitality & Interior Clients This Month</span></p>
+          <h1 class="hero-title display" data-i18n="hero.title">Stop Losing Great Guests Because Your Business Only Has an Instagram Link.</h1>
+          <p class="hero-typewriter"><span id="typewriter-text"></span><span class="typewriter-cursor" aria-hidden="true">|</span></p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-gold" data-i18n="hero.ctaPrimary">Claim Your Free Homepage Preview →</a>
+            <a href="#concepts" class="btn btn-glass" data-i18n="hero.ctaSecondary">Explore Live Venues ↓</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">3 Sec</span>
+              <span class="metric-label" data-i18n="hero.metric1">First-Impression Window</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">0%</span>
+              <span class="metric-label" data-i18n="hero.metric2">Booking App Commissions</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">5–7 Days</span>
+              <span class="metric-label" data-i18n="hero.metric3">From Concept to Live Site</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concepts -->
+    <section id="concepts" class="section">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="concepts.eyebrow">SELECTED CONCEPTS</p>
+        <h2 class="section-title display reveal-up" data-i18n="concepts.heading">Built to Make Guests Hungry—and Clients Ready to Hire.</h2>
+        <div class="bento-grid">
+          <a href="https://seveng630-arch.github.io/VIEWFOOD/" target="_blank" rel="noopener noreferrer" class="bento-card bento-featured reveal-up">
+            
+            
+            <div class="bento-image-wrap">
+              <img src="./assets/projects/restaurant-concept.webp" alt="VIEWFOOD restaurant concept" loading="lazy" width="800" height="1000">
+              <div class="bento-overlay">
+                <span class="bento-tag" data-i18n="concepts.p1.tag">RESTAURANT & FINE DINING</span>
+                <h3 class="bento-title" data-i18n="concepts.p1.title">VIEWFOOD — Turning &quot;Just Looking&quot; Into Reserved Tables</h3>
+                <p class="bento-copy" data-i18n="concepts.p1.copy"><em>The Leak:</em> Diners searching Google tonight skip venues without a menu or ambiance preview. <em>The Fix:</em> A moody, editorial flagship site with instant dish exploration and 1-tap booking—zero third-party cuts.</p>
+                <span class="bento-pill desktop-only" data-i18n="concepts.viewLive">View Live Site ↗</span>
+                <span class="bento-pill mobile-only" data-i18n="concepts.tapLive">Tap Image to Open Live Site ↗</span>
+              </div>
+            </div>
+          </a>
+          <a href="https://seveng630-arch.github.io/TORTILA/" target="_blank" rel="noopener noreferrer" class="bento-card reveal-up">
+            <div class="bento-image-wrap">
+              <img src="./assets/projects/cafe-concept.webp" alt="MIXMATCH cafe concept" loading="lazy" width="1600" height="900">
+              <div class="bento-overlay">
+                <span class="bento-tag" data-i18n="concepts.p2.tag">SPECIALTY CAFE & ROASTERY</span>
+                <h3 class="bento-title" data-i18n="concepts.p2.title">MIXMATCH — Built for the 3-Second Mobile Decision</h3>
+                <p class="bento-copy" data-i18n="concepts.p2.copy"><em>The Leak:</em> Coffee lovers hate digging through buried Instagram highlights just to check hours, location, or signature drinks. <em>The Fix:</em> A lightning-fast mobile menu hub built for table QR scans and Google Maps traffic.</p>
+                <span class="bento-pill desktop-only" data-i18n="concepts.viewLive">View Live Site ↗</span>
+                <span class="bento-pill mobile-only" data-i18n="concepts.tapLive">Tap Image to Open Live Site ↗</span>
+              </div>
+            </div>
+          </a>
+          <a href="https://seveng630-arch.github.io/findng/" target="_blank" rel="noopener noreferrer" class="bento-card reveal-up">
+            <div class="bento-image-wrap">
+              <img src="./assets/projects/interior-concept.webp" alt="The Sanctuary interior concept" loading="lazy" width="1600" height="900">
+              <div class="bento-overlay">
+                <span class="bento-tag" data-i18n="concepts.p3.tag">INTERIOR & ARCHITECTURAL SPACE</span>
+                <h3 class="bento-title" data-i18n="concepts.p3.title">The Sanctuary — High-Ticket Client Positioning</h3>
+                <p class="bento-copy" data-i18n="concepts.p3.copy"><em>The Leak:</em> Instagram compresses your lighting, wood textures, and spatial flow into tiny squares—making premium work look ordinary. <em>The Fix:</em> A quiet-luxury gallery framed like an architectural magazine that attracts serious projects.</p>
+                <span class="bento-pill desktop-only" data-i18n="concepts.viewLive">View Live Site ↗</span>
+                <span class="bento-pill mobile-only" data-i18n="concepts.tapLive">Tap Image to Open Live Site ↗</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section id="comparison" class="section">
+      <div class="container">
+        <h2 class="section-title display reveal-up" data-i18n="comparison.heading">What Happens When Guests Search Your Name Tonight?</h2>
+        <div class="comparison-wrap reveal-up" id="comparison-slider">
+          <div class="comparison-labels">
+            <span data-i18n="comparison.beforeLabel">BEFORE — Instagram & Maps Only</span>
+            <span data-i18n="comparison.afterLabel">AFTER — Your Velour Flagship Website</span>
+          </div>
+          <div class="comparison-container" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0" id="comparison-container">
+            <img class="comparison-img comparison-after" src="./assets/comparison/after-interactive.webp" alt="After: interactive flagship website" width="1600" height="900">
+            <div class="comparison-before-clip" id="comparison-clip">
+              <img class="comparison-img comparison-before" src="./assets/comparison/before-instagram.webp" alt="Before: Instagram only" width="1600" height="900">
+            </div>
+            <div class="comparison-handle" id="comparison-handle" aria-hidden="true">
+              <div class="comparison-handle-line"></div>
+              <div class="comparison-handle-knob"><i data-lucide="move-horizontal"></i></div>
+            </div>
+          </div>
+          
+          <div class="comparison-captions">
+            <p data-i18n="comparison.beforeCaption">Menus buried in Story Highlights · Slow DM replies · Invisible on Google Search.</p>
+            <p data-i18n="comparison.afterCaption">Instant menu, pricing & ambiance · 1-click direct WhatsApp booking · Ranked on local Google Searches.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="section">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="benefits.eyebrow">BUSINESS IMPACT</p>
+        <h2 class="section-title display reveal-up" data-i18n="benefits.heading">Why a Flagship Website Pays for Itself</h2>
+        <div class="benefits-grid">
+          <article class="benefit-card spotlight-card reveal-up" data-i18n="benefits.b1">Capture Google Search Traffic — Show up when locals or tourists search &quot;best cafe near me&quot; or &quot;interior studio&quot;.</article>
+          <article class="benefit-card spotlight-card reveal-up" data-i18n="benefits.b2">Keep 100% of Your Revenue — Stop losing 20–30% margins to third-party booking and delivery apps.</article>
+          <article class="benefit-card spotlight-card reveal-up" data-i18n="benefits.b3">Close High-Ticket Clients Faster — Bespoke design builds instant authority and eliminates price objections.</article>
+          <article class="benefit-card spotlight-card reveal-up" data-i18n="benefits.b4">Eliminate Repetitive DMs — Hours, parking, menu, and location answered automatically 24/7.</article>
+          <article class="benefit-card spotlight-card reveal-up" data-i18n="benefits.b5">Built for Thumbs, Not Just Laptops — Opens in under 1.5 seconds on mobile phones and QR scans.</article>
+          <article class="benefit-card spotlight-card reveal-up" data-i18n="benefits.b6">Atmosphere You Can Almost Feel — Smooth, restrained motion choreography tailored to your physical space.</article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio -->
+    <section id="studio" class="section">
+      <div class="container studio-grid">
+        <div class="founder-card-wrap reveal-up">
+          
+          <div class="founder-card" id="founder-card">
+            <div class="founder-glare" id="founder-glare"></div>
+            <img src="./assets/profile/delano-portrait.webp" alt="Delano, Founder of Velour Studio" width="600" height="800" loading="lazy">
+            <div class="founder-bar glass-surface">
+              <span class="status-dot small"></span>
+              <span data-i18n="studio.founderBar">Delano — Founder, Velour Studio</span>
+            </div>
+          </div>
+        </div>
+        <div class="studio-content reveal-up">
+          <blockquote class="studio-quote">
+            <p data-i18n="studio.quote">&quot;You poured your heart into designing an unforgettable physical space. My job at Velour Studio is to make sure your online presence commands that exact same respect.&quot;</p>
+            <footer data-i18n="studio.quoteAttr">— Delano, Founder</footer>
+          </blockquote>
+          
+          <div class="guarantee-cards">
+            <article class="guarantee-card glass-surface">
+              <h3 data-i18n="studio.g1.title">See Your Homepage Before Paying a Single Dollar</h3>
+              <p data-i18n="studio.g1.body">Custom visual preview built with your actual brand & photos first. Love it? We build it. Not for you? You owe nothing.</p>
+            </article>
+            <article class="guarantee-card glass-surface">
+              <h3 data-i18n="studio.g2.title">Live & Ready for Guests in 5–7 Days</h3>
+              <p data-i18n="studio.g2.body">Launched within one week instead of waiting two months for a traditional agency.</p>
+            </article>
+            <article class="guarantee-card glass-surface">
+              <h3 data-i18n="studio.g3.title">100% Ownership—Zero Monthly Lock-In</h3>
+              <p data-i18n="studio.g3.body">Your domain, code, and assets belong entirely to you forever with no recurring agency retainer.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="process.eyebrow">HOW IT WORKS</p>
+        <h2 class="section-title display reveal-up" data-i18n="process.heading">From First Message to Live Website</h2>
+        <ol class="process-timeline reveal-up">
+          <li><span class="process-num">01</span><span data-i18n="process.s1">Free 48h Concept Preview</span></li>
+          <li><span class="process-num">02</span><span data-i18n="process.s2">Structure & Menu/Gallery Setup</span></li>
+          <li><span class="process-num">03</span><span data-i18n="process.s3">Build & Motion Choreography</span></li>
+          <li><span class="process-num">04</span><span data-i18n="process.s4">Domain Launch & Full Handover</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-outreach reveal-up">
+          <h2 class="section-title display" data-i18n="contact.heading">Want to See How Your Venue Would Look as a Flagship Website?</h2>
+          <p class="contact-sub" data-i18n="contact.sub">Send me your business name or Instagram handle. Within 48 hours, I'll send back a tailored homepage concept idea—zero pressure, zero obligation.</p>
+          <div class="contact-direct">
+            <a href="#" class="btn btn-gold btn-whatsapp" id="whatsapp-direct" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="message-circle"></i>
+              <span data-i18n="contact.whatsapp">Message on WhatsApp</span>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61597139259005" class="btn btn-glass" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="facebook"></i>
+              <span data-i18n="contact.facebook">Ciputra Delano on Facebook</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-up">
+          <form id="contact-form" class="contact-form glass-surface" novalidate>
+            <div class="form-group">
+              <label for="name" data-i18n="form.name">Your Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="business" data-i18n="form.business">Business Name & Instagram / Google Maps Link</label>
+              <input type="text" id="business" name="business" required>
+            </div>
+            <div class="form-group">
+              <label for="business-type" data-i18n="form.type">Business Type</label>
+              <select id="business-type" name="business_type" required>
+                <option value="" data-i18n="form.typePlaceholder">Select your business type</option>
+                <option value="cafe" data-i18n="form.typeCafe">Cafe / Coffee Roastery</option>
+                <option value="restaurant" data-i18n="form.typeRestaurant">Restaurant / Fine Dining</option>
+                <option value="interior" data-i18n="form.typeInterior">Interior Design Studio</option>
+                <option value="other" data-i18n="form.typeOther">Other Hospitality</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="reply-channel" data-i18n="form.channel">How Should I Send Your Preview Back?</label>
+              <select id="reply-channel" name="reply_channel" required>
+                <option value="whatsapp">WhatsApp</option>
+                <option value="facebook">Facebook / Messenger</option>
+                <option value="email">Email</option>
+                <option value="instagram">Instagram DM</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-detail" id="contact-detail-label" data-i18n="form.whatsappLabel">Your WhatsApp Number</label>
+              <input type="text" id="contact-detail" name="contact_detail" required data-i18n-placeholder="form.whatsappPh" placeholder="e.g. +62 812... or +61 4XX...">
+            </div>
+            <div class="form-group">
+              <label for="note" data-i18n="form.note">Short Note (Optional)</label>
+              <textarea id="note" name="note" rows="3"></textarea>
+            </div>
+            
+            <input type="hidden" name="access_key" id="access-key-field">
+            <input type="hidden" name="subject" value="VELOUR — New Concept Preview Request">
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold btn-full" data-i18n="form.submit">Get My Free 48-Hour Concept Preview →</button>
+              <button type="button" class="btn btn-icon btn-glass" id="whatsapp-form-send" aria-label="Send via WhatsApp">
+                <i data-lucide="send"></i>
+              </button>
+            </div>
+            <div id="form-success" class="form-success hidden" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 VELOUR STUDIO. Founded by Delano.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://seveng630-arch.github.io/VIEWFOOD/" target="_blank" rel="noopener noreferrer">VIEWFOOD</a>
+        <a href="https://seveng630-arch.github.io/TORTILA/" target="_blank" rel="noopener noreferrer">MIXMATCH</a>
+        <a href="https://seveng630-arch.github.io/findng/" target="_blank" rel="noopener noreferrer" data-i18n="footer.sanctuary">The Sanctuary</a>
+        <a href="#" id="footer-whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.facebook.com/profile.php?id=61597139259005" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top glass-nav" id="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
